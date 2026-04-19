@@ -1,0 +1,38 @@
+/* ===== START: Essential Styles ===== */
+/* Bootstrap color classes are used directly in HTML. */
+
+.hero-slide {
+    height: 60vh;
+    min-height: 320px;
+    background: center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+    position: absolute;
+    color: #fff;
+    bottom: 20%;
+    left: 10%;
+}
+
+.food-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.zoom-wrap {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.zoom-img {
+    width: 100%;
+}
+
+/* ===== END: Essential Styles ===== */
